@@ -1,0 +1,101 @@
+
+.header {
+    padding: 4rem;
+    font-weight: bold;
+    text-align: center;
+    font-size: 50px;
+    color: rgb(137, 16, 16);
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    border: 2px solid;
+
+}
+
+.upper {
+    justify-content: space-between;
+  align-items: flex-start;
+  text-align: justify;
+  display: flex;
+   
+}
+.image-row {
+   display: flex;
+  gap: 20px;
+}
+.italicized {
+   font-style: italic; 
+   font-family: 'Epunda Slab';
+   text-align: center;
+}
+
+.date {
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    width: 50vw;
+}
+
+.nav {
+    width: 50vw;
+    font-size: 20px;
+    padding-left: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 900px;
+    word-spacing: 2.5em;
+    
+}
+
+h1 {
+    font-weight: bold;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'DM Serif Display';
+    word-spacing: .1em;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 50%;
+  border: 2px;
+}
+
+.divider {
+width: 100%;
+  height:3px; 
+  background-color: rgb(109, 109, 109);
+  margin: 30px 0;
+
+}
+.card-container {
+    display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  text-align: justify;
+  font-size: 20px;
+  
+    
+}
+
+.bold {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 35px;
+}
+
+.leftside{
+    text-align: justify;
+    line-height: 55px;
+    width: 50vw;
+    font-family: 'Playfair Display';
+    margin-left: 100px;
+}
+
+.rightside {
+    width: 50vw; 
+    padding-left: 20px;
+    font-family: 'Playfair Display';
+    text-align: justify;
+    line-height: 55px;
+    margin-right: 100px;
+}
